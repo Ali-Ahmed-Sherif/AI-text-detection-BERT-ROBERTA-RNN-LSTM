@@ -1,0 +1,23 @@
+{
+ "name": "lstm_raw_lr0.001_h128",
+ "cell": "lstm",
+ "version": "raw",
+ "lr": 0.001,
+ "hidden": 128,
+ "embed_dim": 128,
+ "dropout": 0.3,
+ "batch_size": 64,
+ "max_len": 256,
+ "seed": 42,
+ "vocab_size": 30002,
+ "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+ "on_colab": false,
+ "started_at": "2026-12-14 08:52:12",
+ "finished_at": "2026-12-14 09:04:26",
+ "total_sec": 734.2,
+ "epochs_run": 10,
+ "sec_per_epoch": 73.4,
+ "best_epoch": 8,
+ "best_val_acc": 0.9791666666666666,
+ "best_val_f1": 0.979047619047619
+}

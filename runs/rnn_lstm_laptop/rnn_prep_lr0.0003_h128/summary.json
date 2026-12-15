@@ -1,0 +1,23 @@
+{
+ "name": "rnn_prep_lr0.0003_h128",
+ "cell": "rnn",
+ "version": "prep",
+ "lr": 0.0003,
+ "hidden": 128,
+ "embed_dim": 128,
+ "dropout": 0.3,
+ "batch_size": 64,
+ "max_len": 256,
+ "seed": 42,
+ "vocab_size": 27938,
+ "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+ "on_colab": false,
+ "started_at": "2026-12-14 08:36:19",
+ "finished_at": "2026-12-14 08:42:51",
+ "total_sec": 392.2,
+ "epochs_run": 7,
+ "sec_per_epoch": 56.0,
+ "best_epoch": 5,
+ "best_val_acc": 0.9194023569023569,
+ "best_val_f1": 0.9187009127573764
+}

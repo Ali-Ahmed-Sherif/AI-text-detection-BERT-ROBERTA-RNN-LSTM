@@ -1,0 +1,11 @@
+# Project brief
+*.pdf
+
+# Model checkpoints (~184 MB in runs/; recreate by running the notebooks)
+*.pt
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/

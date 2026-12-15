@@ -1,0 +1,82 @@
+## Key numbers
+{
+ "seed": 42,
+ "eligible_questions": 23865,
+ "samples": 47730,
+ "dropped": {
+  "no ChatGPT answer": 457
+ },
+ "per_split": {
+  "train": {
+   "human": 16724,
+   "ai": 16724
+  },
+  "val": {
+   "human": 2376,
+   "ai": 2376
+  },
+  "test": {
+   "human": 4765,
+   "ai": 4765
+  }
+ },
+ "empty_after_preprocessing": 2
+}
+
+## Samples per source and class
+label           AI  human    All
+source                          
+finance       3933   3933   7866
+medicine      1246   1246   2492
+open_qa       1187   1187   2374
+reddit_eli5  16657  16657  33314
+wiki_csai      842    842   1684
+All          23865  23865  47730
+
+## Words per text
+                     count   mean    50%    90%    99%     max
+source      label                                             
+finance     AI      3933.0  204.9  206.0  280.0  363.4   544.0
+            human   3933.0  175.6  129.0  356.8  752.0  1629.0
+medicine    AI      1246.0  187.8  185.0  259.0  338.5   407.0
+            human   1246.0   82.2   74.0  140.0  239.1   363.0
+open_qa     AI      1187.0  118.5  106.0  199.0  277.3   580.0
+            human   1187.0   31.4   27.0   52.0  104.1   206.0
+reddit_eli5 AI     16657.0  174.9  173.0  241.0  317.4   639.0
+            human  16657.0  136.4   83.0  300.0  845.0  7904.0
+wiki_csai   AI       842.0  185.3  187.5  242.9  320.3   373.0
+            human    842.0  195.5  166.0  368.9  577.0   695.0
+
+## Style shortcut check (% of texts)
+% of texts                  AI  human
+space before punctuation   0.3   74.1
+contains newline          33.8    2.7
+contains URL               0.1    1.5
+starts lowercase           0.3    3.1
+contains digit            22.9   43.5
+first-person 'I '          9.8   32.6
+literal '\n' characters    9.5    0.0
+
+## Split x class
+label     AI  human    All
+split                     
+test    4765   4765   9530
+train  16724  16724  33448
+val     2376   2376   4752
+All    23865  23865  47730
+
+## Source share per split (%)
+split        test  train   val
+source                        
+finance      16.4   16.5  16.5
+medicine      5.2    5.2   5.2
+open_qa       5.0    5.0   5.0
+reddit_eli5  69.8   69.8  69.9
+wiki_csai     3.6    3.5   3.5
+
+## Transformer token lengths
+           tokenizer    version  p50  p90  p99  >128 tokens (%)  >256 tokens (%)  >512 tokens (%)
+0  bert-base-uncased   text_raw  175  321  710             65.3             22.0              2.5
+1  bert-base-uncased  text_prep   82  153  327             17.9              2.0              0.2
+2       roberta-base   text_raw  174  320  708             64.8             21.4              2.4
+3       roberta-base  text_prep   82  153  320             17.7              2.0              0.2

@@ -1,0 +1,23 @@
+{
+ "seed": 42,
+ "eligible_questions": 23865,
+ "samples": 47730,
+ "dropped": {
+  "no ChatGPT answer": 457
+ },
+ "per_split": {
+  "train": {
+   "human": 16724,
+   "ai": 16724
+  },
+  "val": {
+   "human": 2376,
+   "ai": 2376
+  },
+  "test": {
+   "human": 4765,
+   "ai": 4765
+  }
+ },
+ "empty_after_preprocessing": 2
+}
