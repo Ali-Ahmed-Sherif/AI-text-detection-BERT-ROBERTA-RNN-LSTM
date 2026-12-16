@@ -1,0 +1,295 @@
+Notebook started at 2026-12-15 16:07:15 | Colab | Tesla T4 | data: /content/drive/MyDrive/dl_task2/data/hc3_task2.parquet | data file size: 39373194 bytes
+train  33448 texts | AI share 0.50
+val     4752 texts | AI share 0.50
+test    9530 texts | AI share 0.50
+
+===== bert (bert-base-cased) started 2026-12-15 16:07:21 =====
+[bert] raw: vocabulary 28,996 | train tokens median 177, truncated at 512: 2.4%
+[bert] encoding raw texts (max 512 tokens) started 2026-12-15 16:07:59
+[bert] encoding raw finished 2026-12-15 16:09:48 | took 0h 01m 49s
+[bert] stage1_raw_required_lr0.001_do0.1: best val acc 0.9865 at epoch 5/9 | 0h 00m 05s
+[bert] stage1_raw_required_lr0.001_do0.3: best val acc 0.9878 at epoch 10/14 | 0h 00m 07s
+[bert] stage1_raw_required_lr0.0003_do0.1: best val acc 0.9888 at epoch 8/12 | 0h 00m 06s
+[bert] stage1_raw_required_lr0.0003_do0.3: best val acc 0.9907 at epoch 15/19 | 0h 00m 11s
+[bert] stage1_raw_linear_lr0.001_do0.1: best val acc 0.9743 at epoch 33/37 | 0h 00m 11s
+[bert] stage1_raw_linear_lr0.001_do0.3: best val acc 0.9672 at epoch 33/37 | 0h 00m 11s
+[bert] stage1_raw_linear_lr0.0003_do0.1: best val acc 0.9636 at epoch 40/40 | 0h 00m 12s
+[bert] stage1_raw_linear_lr0.0003_do0.3: best val acc 0.9577 at epoch 36/40 | 0h 00m 12s
+[bert] prep: vocabulary 28,996 | train tokens median 85, truncated at 256: 2.2%
+[bert] encoding prep texts (max 256 tokens) started 2026-12-15 16:11:17
+[bert] encoding prep finished 2026-12-15 16:12:14 | took 0h 00m 57s
+[bert] stage1_prep_required_lr0.001_do0.1: best val acc 0.9434 at epoch 5/9 | 0h 00m 04s
+[bert] stage1_prep_required_lr0.001_do0.3: best val acc 0.9398 at epoch 5/9 | 0h 00m 04s
+[bert] stage1_prep_required_lr0.0003_do0.1: best val acc 0.9527 at epoch 13/17 | 0h 00m 09s
+[bert] stage1_prep_required_lr0.0003_do0.3: best val acc 0.9543 at epoch 22/26 | 0h 00m 13s
+[bert] stage1_prep_linear_lr0.001_do0.1: best val acc 0.9236 at epoch 40/40 | 0h 00m 12s
+[bert] stage1_prep_linear_lr0.001_do0.3: best val acc 0.9093 at epoch 21/25 | 0h 00m 07s
+[bert] stage1_prep_linear_lr0.0003_do0.1: best val acc 0.9118 at epoch 40/40 | 0h 00m 12s
+[bert] stage1_prep_linear_lr0.0003_do0.3: best val acc 0.9040 at epoch 40/40 | 0h 00m 12s
+[bert] trainable: encoder layers 9-12 = 28,351,488 weights, head = 566,273 | frozen: embeddings + layers 1-8 | 26.6% of 108,876,545 weights train
+
+[bert] stage2_raw_enclr2e-05 started 2026-12-15 16:13:29 | head starts from stage1_raw_required_lr0.0003_do0.3 (val acc 0.9907) | 2091 steps per epoch
+  epoch 1 step 200/2091 | train loss 0.1777 acc 0.9569 | 0h 00m 34s elapsed, ~0h 05m 23s left
+  epoch 1 step 400/2091 | train loss 0.1193 acc 0.9711 | 0h 01m 08s elapsed, ~0h 04m 49s left
+  epoch 1 step 600/2091 | train loss 0.1026 acc 0.9755 | 0h 01m 42s elapsed, ~0h 04m 14s left
+  epoch 1 step 800/2091 | train loss 0.0858 acc 0.9798 | 0h 02m 17s elapsed, ~0h 03m 41s left
+  epoch 1 step 1000/2091 | train loss 0.0800 acc 0.9813 | 0h 02m 51s elapsed, ~0h 03m 07s left
+  epoch 1 step 1200/2091 | train loss 0.0774 acc 0.9829 | 0h 03m 26s elapsed, ~0h 02m 33s left
+  epoch 1 step 1400/2091 | train loss 0.0703 acc 0.9844 | 0h 04m 00s elapsed, ~0h 01m 59s left
+  epoch 1 step 1600/2091 | train loss 0.0653 acc 0.9855 | 0h 04m 34s elapsed, ~0h 01m 24s left
+  epoch 1 step 1800/2091 | train loss 0.0640 acc 0.9860 | 0h 05m 07s elapsed, ~0h 00m 50s left
+  epoch 1 step 2000/2091 | train loss 0.0622 acc 0.9864 | 0h 05m 42s elapsed, ~0h 00m 16s left
+  epoch 1 step 2091/2091 | train loss 0.0610 acc 0.9866 | 0h 05m 57s elapsed, ~0h 00m 00s left
+  epoch 1 finished 2026-12-15 16:19:39 | took 0h 06m 09s | train loss 0.0610 | val loss 0.0950 acc 0.9798 f1 0.9802  <- best
+  epoch 2 step 200/2091 | train loss 0.0156 acc 0.9972 | 0h 00m 34s elapsed, ~0h 05m 22s left
+  epoch 2 step 400/2091 | train loss 0.0212 acc 0.9969 | 0h 01m 09s elapsed, ~0h 04m 52s left
+  epoch 2 step 600/2091 | train loss 0.0203 acc 0.9968 | 0h 01m 43s elapsed, ~0h 04m 15s left
+  epoch 2 step 800/2091 | train loss 0.0219 acc 0.9964 | 0h 02m 16s elapsed, ~0h 03m 40s left
+  epoch 2 step 1000/2091 | train loss 0.0207 acc 0.9966 | 0h 02m 50s elapsed, ~0h 03m 06s left
+  epoch 2 step 1200/2091 | train loss 0.0204 acc 0.9965 | 0h 03m 25s elapsed, ~0h 02m 32s left
+  epoch 2 step 1400/2091 | train loss 0.0206 acc 0.9964 | 0h 03m 59s elapsed, ~0h 01m 58s left
+  epoch 2 step 1600/2091 | train loss 0.0214 acc 0.9958 | 0h 04m 32s elapsed, ~0h 01m 24s left
+  epoch 2 step 1800/2091 | train loss 0.0220 acc 0.9957 | 0h 05m 06s elapsed, ~0h 00m 49s left
+  epoch 2 step 2000/2091 | train loss 0.0212 acc 0.9959 | 0h 05m 40s elapsed, ~0h 00m 15s left
+  epoch 2 step 2091/2091 | train loss 0.0208 acc 0.9960 | 0h 05m 56s elapsed, ~0h 00m 00s left
+  epoch 2 finished 2026-12-15 16:25:47 | took 0h 06m 08s | train loss 0.0208 | val loss 0.2773 acc 0.9634 f1 0.9647
+  epoch 3 step 200/2091 | train loss 0.0080 acc 0.9984 | 0h 00m 35s elapsed, ~0h 05m 29s left
+  epoch 3 step 400/2091 | train loss 0.0098 acc 0.9978 | 0h 01m 09s elapsed, ~0h 04m 51s left
+  epoch 3 step 600/2091 | train loss 0.0079 acc 0.9982 | 0h 01m 43s elapsed, ~0h 04m 16s left
+  epoch 3 step 800/2091 | train loss 0.0077 acc 0.9984 | 0h 02m 16s elapsed, ~0h 03m 39s left
+  epoch 3 step 1000/2091 | train loss 0.0097 acc 0.9981 | 0h 02m 50s elapsed, ~0h 03m 06s left
+  epoch 3 step 1200/2091 | train loss 0.0093 acc 0.9981 | 0h 03m 24s elapsed, ~0h 02m 32s left
+  epoch 3 step 1400/2091 | train loss 0.0099 acc 0.9980 | 0h 04m 00s elapsed, ~0h 01m 58s left
+  epoch 3 step 1600/2091 | train loss 0.0110 acc 0.9980 | 0h 04m 33s elapsed, ~0h 01m 24s left
+  epoch 3 step 1800/2091 | train loss 0.0116 acc 0.9978 | 0h 05m 08s elapsed, ~0h 00m 50s left
+  epoch 3 step 2000/2091 | train loss 0.0126 acc 0.9977 | 0h 05m 42s elapsed, ~0h 00m 16s left
+  epoch 3 step 2091/2091 | train loss 0.0136 acc 0.9976 | 0h 05m 57s elapsed, ~0h 00m 00s left
+  epoch 3 finished 2026-12-15 16:31:56 | took 0h 06m 08s | train loss 0.0136 | val loss 0.1122 acc 0.9838 f1 0.9840  <- best
+[bert] stage2_raw_enclr2e-05 finished 2026-12-15 16:31:56 | total 0h 18m 27s | best val acc 0.9838 (epoch 3)
+[bert] trainable: encoder layers 9-12 = 28,351,488 weights, head = 566,273 | frozen: embeddings + layers 1-8 | 26.6% of 108,876,545 weights train
+
+[bert] stage2_raw_enclr5e-05 started 2026-12-15 16:31:58 | head starts from stage1_raw_required_lr0.0003_do0.3 (val acc 0.9907) | 2091 steps per epoch
+  epoch 1 step 200/2091 | train loss 0.2511 acc 0.9519 | 0h 00m 33s elapsed, ~0h 05m 16s left
+  epoch 1 step 400/2091 | train loss 0.1584 acc 0.9694 | 0h 01m 06s elapsed, ~0h 04m 40s left
+  epoch 1 step 600/2091 | train loss 0.1307 acc 0.9750 | 0h 01m 39s elapsed, ~0h 04m 06s left
+  epoch 1 step 800/2091 | train loss 0.1114 acc 0.9792 | 0h 02m 13s elapsed, ~0h 03m 34s left
+  epoch 1 step 1000/2091 | train loss 0.1001 acc 0.9812 | 0h 02m 46s elapsed, ~0h 03m 01s left
+  epoch 1 step 1200/2091 | train loss 0.0928 acc 0.9826 | 0h 03m 19s elapsed, ~0h 02m 28s left
+  epoch 1 step 1400/2091 | train loss 0.0863 acc 0.9837 | 0h 03m 52s elapsed, ~0h 01m 55s left
+  epoch 1 step 1600/2091 | train loss 0.0804 acc 0.9846 | 0h 04m 25s elapsed, ~0h 01m 21s left
+  epoch 1 step 1800/2091 | train loss 0.0757 acc 0.9856 | 0h 04m 57s elapsed, ~0h 00m 48s left
+  epoch 1 step 2000/2091 | train loss 0.0732 acc 0.9862 | 0h 05m 30s elapsed, ~0h 00m 15s left
+  epoch 1 step 2091/2091 | train loss 0.0713 acc 0.9866 | 0h 05m 45s elapsed, ~0h 00m 00s left
+  epoch 1 finished 2026-12-15 16:37:56 | took 0h 05m 56s | train loss 0.0713 | val loss 0.0902 acc 0.9851 f1 0.9853  <- best
+  epoch 2 step 200/2091 | train loss 0.0153 acc 0.9959 | 0h 00m 33s elapsed, ~0h 05m 10s left
+  epoch 2 step 400/2091 | train loss 0.0201 acc 0.9958 | 0h 01m 07s elapsed, ~0h 04m 41s left
+  epoch 2 step 600/2091 | train loss 0.0199 acc 0.9955 | 0h 01m 39s elapsed, ~0h 04m 06s left
+  epoch 2 step 800/2091 | train loss 0.0215 acc 0.9951 | 0h 02m 11s elapsed, ~0h 03m 32s left
+  epoch 2 step 1000/2091 | train loss 0.0214 acc 0.9951 | 0h 02m 44s elapsed, ~0h 02m 59s left
+  epoch 2 step 1200/2091 | train loss 0.0206 acc 0.9954 | 0h 03m 18s elapsed, ~0h 02m 27s left
+  epoch 2 step 1400/2091 | train loss 0.0200 acc 0.9955 | 0h 03m 51s elapsed, ~0h 01m 54s left
+  epoch 2 step 1600/2091 | train loss 0.0198 acc 0.9956 | 0h 04m 23s elapsed, ~0h 01m 21s left
+  epoch 2 step 1800/2091 | train loss 0.0193 acc 0.9957 | 0h 04m 55s elapsed, ~0h 00m 48s left
+  epoch 2 step 2000/2091 | train loss 0.0186 acc 0.9959 | 0h 05m 28s elapsed, ~0h 00m 15s left
+  epoch 2 step 2091/2091 | train loss 0.0181 acc 0.9961 | 0h 05m 44s elapsed, ~0h 00m 00s left
+  epoch 2 finished 2026-12-15 16:43:52 | took 0h 05m 56s | train loss 0.0181 | val loss 0.2558 acc 0.9632 f1 0.9645
+  epoch 3 step 200/2091 | train loss 0.0137 acc 0.9972 | 0h 00m 35s elapsed, ~0h 05m 29s left
+  epoch 3 step 400/2091 | train loss 0.0102 acc 0.9981 | 0h 01m 09s elapsed, ~0h 04m 51s left
+  epoch 3 step 600/2091 | train loss 0.0082 acc 0.9984 | 0h 01m 43s elapsed, ~0h 04m 16s left
+  epoch 3 step 800/2091 | train loss 0.0091 acc 0.9985 | 0h 02m 16s elapsed, ~0h 03m 40s left
+  epoch 3 step 1000/2091 | train loss 0.0123 acc 0.9977 | 0h 02m 50s elapsed, ~0h 03m 06s left
+  epoch 3 step 1200/2091 | train loss 0.0109 acc 0.9979 | 0h 03m 24s elapsed, ~0h 02m 32s left
+  epoch 3 step 1400/2091 | train loss 0.0113 acc 0.9977 | 0h 04m 00s elapsed, ~0h 01m 58s left
+  epoch 3 step 1600/2091 | train loss 0.0117 acc 0.9977 | 0h 04m 33s elapsed, ~0h 01m 24s left
+  epoch 3 step 1800/2091 | train loss 0.0125 acc 0.9976 | 0h 05m 08s elapsed, ~0h 00m 50s left
+  epoch 3 step 2000/2091 | train loss 0.0140 acc 0.9972 | 0h 05m 42s elapsed, ~0h 00m 16s left
+  epoch 3 step 2091/2091 | train loss 0.0139 acc 0.9972 | 0h 05m 58s elapsed, ~0h 00m 00s left
+  epoch 3 finished 2026-12-15 16:50:02 | took 0h 06m 10s | train loss 0.0139 | val loss 0.4097 acc 0.9575 f1 0.9592
+[bert] stage2_raw_enclr5e-05 finished 2026-12-15 16:50:02 | total 0h 18m 04s | best val acc 0.9851 (epoch 1)
+[bert] trainable: encoder layers 9-12 = 28,351,488 weights, head = 566,273 | frozen: embeddings + layers 1-8 | 26.6% of 108,876,545 weights train
+
+[bert] stage2_prep_enclr5e-05 started 2026-12-15 16:50:03 | head starts from stage1_prep_required_lr0.0003_do0.3 (val acc 0.9543) | 2091 steps per epoch
+  epoch 1 step 200/2091 | train loss 0.4040 acc 0.8884 | 0h 00m 17s elapsed, ~0h 02m 45s left
+  epoch 1 step 400/2091 | train loss 0.3327 acc 0.9069 | 0h 00m 34s elapsed, ~0h 02m 26s left
+  epoch 1 step 600/2091 | train loss 0.3007 acc 0.9171 | 0h 00m 52s elapsed, ~0h 02m 08s left
+  epoch 1 step 800/2091 | train loss 0.2731 acc 0.9234 | 0h 01m 09s elapsed, ~0h 01m 52s left
+  epoch 1 step 1000/2091 | train loss 0.2520 acc 0.9284 | 0h 01m 27s elapsed, ~0h 01m 34s left
+  epoch 1 step 1200/2091 | train loss 0.2392 acc 0.9326 | 0h 01m 44s elapsed, ~0h 01m 17s left
+  epoch 1 step 1400/2091 | train loss 0.2285 acc 0.9354 | 0h 02m 01s elapsed, ~0h 01m 00s left
+  epoch 1 step 1600/2091 | train loss 0.2186 acc 0.9378 | 0h 02m 19s elapsed, ~0h 00m 43s left
+  epoch 1 step 1800/2091 | train loss 0.2116 acc 0.9405 | 0h 02m 36s elapsed, ~0h 00m 25s left
+  epoch 1 step 2000/2091 | train loss 0.2044 acc 0.9426 | 0h 02m 53s elapsed, ~0h 00m 08s left
+  epoch 1 step 2091/2091 | train loss 0.2005 acc 0.9439 | 0h 03m 01s elapsed, ~0h 00m 00s left
+  epoch 1 finished 2026-12-15 16:53:11 | took 0h 03m 07s | train loss 0.2005 | val loss 0.0820 acc 0.9783 f1 0.9784  <- best
+  epoch 2 step 200/2091 | train loss 0.0817 acc 0.9744 | 0h 00m 17s elapsed, ~0h 02m 44s left
+  epoch 2 step 400/2091 | train loss 0.0957 acc 0.9727 | 0h 00m 35s elapsed, ~0h 02m 28s left
+  epoch 2 step 600/2091 | train loss 0.0942 acc 0.9730 | 0h 00m 52s elapsed, ~0h 02m 09s left
+  epoch 2 step 800/2091 | train loss 0.0919 acc 0.9738 | 0h 01m 09s elapsed, ~0h 01m 51s left
+  epoch 2 step 1000/2091 | train loss 0.0935 acc 0.9736 | 0h 01m 26s elapsed, ~0h 01m 34s left
+  epoch 2 step 1200/2091 | train loss 0.0950 acc 0.9734 | 0h 01m 44s elapsed, ~0h 01m 17s left
+  epoch 2 step 1400/2091 | train loss 0.0943 acc 0.9737 | 0h 02m 01s elapsed, ~0h 01m 00s left
+  epoch 2 step 1600/2091 | train loss 0.0942 acc 0.9735 | 0h 02m 18s elapsed, ~0h 00m 42s left
+  epoch 2 step 1800/2091 | train loss 0.0939 acc 0.9739 | 0h 02m 35s elapsed, ~0h 00m 25s left
+  epoch 2 step 2000/2091 | train loss 0.0921 acc 0.9746 | 0h 02m 52s elapsed, ~0h 00m 08s left
+  epoch 2 step 2091/2091 | train loss 0.0923 acc 0.9745 | 0h 03m 00s elapsed, ~0h 00m 00s left
+  epoch 2 finished 2026-12-15 16:56:18 | took 0h 03m 06s | train loss 0.0923 | val loss 0.2268 acc 0.9428 f1 0.9457
+  epoch 3 step 200/2091 | train loss 0.0465 acc 0.9866 | 0h 00m 17s elapsed, ~0h 02m 44s left
+  epoch 3 step 400/2091 | train loss 0.0610 acc 0.9848 | 0h 00m 35s elapsed, ~0h 02m 26s left
+  epoch 3 step 600/2091 | train loss 0.0582 acc 0.9849 | 0h 00m 52s elapsed, ~0h 02m 09s left
+  epoch 3 step 800/2091 | train loss 0.0583 acc 0.9849 | 0h 01m 09s elapsed, ~0h 01m 51s left
+  epoch 3 step 1000/2091 | train loss 0.0610 acc 0.9840 | 0h 01m 26s elapsed, ~0h 01m 34s left
+  epoch 3 step 1200/2091 | train loss 0.0622 acc 0.9840 | 0h 01m 44s elapsed, ~0h 01m 17s left
+  epoch 3 step 1400/2091 | train loss 0.0629 acc 0.9842 | 0h 02m 01s elapsed, ~0h 01m 00s left
+  epoch 3 step 1600/2091 | train loss 0.0659 acc 0.9834 | 0h 02m 18s elapsed, ~0h 00m 43s left
+  epoch 3 step 1800/2091 | train loss 0.0672 acc 0.9832 | 0h 02m 36s elapsed, ~0h 00m 25s left
+  epoch 3 step 2000/2091 | train loss 0.0674 acc 0.9831 | 0h 02m 53s elapsed, ~0h 00m 08s left
+  epoch 3 step 2091/2091 | train loss 0.0667 acc 0.9833 | 0h 03m 01s elapsed, ~0h 00m 00s left
+  epoch 3 finished 2026-12-15 16:59:25 | took 0h 03m 07s | train loss 0.0667 | val loss 0.1414 acc 0.9790 f1 0.9791  <- best
+[bert] stage2_prep_enclr5e-05 finished 2026-12-15 16:59:25 | total 0h 09m 22s | best val acc 0.9790 (epoch 3)
+===== bert finished 2026-12-15 16:59:26 | 0h 52m 06s =====
+
+===== roberta (roberta-base) started 2026-12-15 16:59:26 =====
+[roberta] raw: vocabulary 50,265 | train tokens median 173, truncated at 512: 2.2%
+[roberta] encoding raw texts (max 512 tokens) started 2026-12-15 17:00:03
+[roberta] encoding raw finished 2026-12-15 17:01:59 | took 0h 01m 56s
+[roberta] stage1_raw_required_lr0.001_do0.1: best val acc 0.9962 at epoch 4/8 | 0h 00m 04s
+[roberta] stage1_raw_required_lr0.001_do0.3: best val acc 0.9964 at epoch 3/7 | 0h 00m 03s
+[roberta] stage1_raw_required_lr0.0003_do0.1: best val acc 0.9977 at epoch 15/19 | 0h 00m 10s
+[roberta] stage1_raw_required_lr0.0003_do0.3: best val acc 0.9975 at epoch 15/19 | 0h 00m 10s
+[roberta] stage1_raw_linear_lr0.001_do0.1: best val acc 0.9884 at epoch 40/40 | 0h 00m 12s
+[roberta] stage1_raw_linear_lr0.001_do0.3: best val acc 0.9865 at epoch 40/40 | 0h 00m 12s
+[roberta] stage1_raw_linear_lr0.0003_do0.1: best val acc 0.9718 at epoch 40/40 | 0h 00m 12s
+[roberta] stage1_raw_linear_lr0.0003_do0.3: best val acc 0.9695 at epoch 40/40 | 0h 00m 12s
+[roberta] prep: vocabulary 50,265 | train tokens median 80, truncated at 256: 1.9%
+[roberta] encoding prep texts (max 256 tokens) started 2026-12-15 17:03:28
+[roberta] encoding prep finished 2026-12-15 17:04:23 | took 0h 00m 55s
+[roberta] stage1_prep_required_lr0.001_do0.1: best val acc 0.9686 at epoch 18/22 | 0h 00m 11s
+[roberta] stage1_prep_required_lr0.001_do0.3: best val acc 0.9653 at epoch 9/13 | 0h 00m 07s
+[roberta] stage1_prep_required_lr0.0003_do0.1: best val acc 0.9699 at epoch 27/31 | 0h 00m 16s
+[roberta] stage1_prep_required_lr0.0003_do0.3: best val acc 0.9712 at epoch 24/28 | 0h 00m 14s
+[roberta] stage1_prep_linear_lr0.001_do0.1: best val acc 0.9373 at epoch 39/40 | 0h 00m 12s
+[roberta] stage1_prep_linear_lr0.001_do0.3: best val acc 0.9348 at epoch 40/40 | 0h 00m 11s
+[roberta] stage1_prep_linear_lr0.0003_do0.1: best val acc 0.9158 at epoch 40/40 | 0h 00m 12s
+[roberta] stage1_prep_linear_lr0.0003_do0.3: best val acc 0.9131 at epoch 40/40 | 0h 00m 12s
+[roberta] trainable: encoder layers 9-12 = 28,351,488 weights, head = 566,273 | frozen: embeddings + layers 1-8 | 23.1% of 125,211,905 weights train
+
+[roberta] stage2_raw_enclr2e-05 started 2026-12-15 17:05:59 | head starts from stage1_raw_required_lr0.0003_do0.1 (val acc 0.9977) | 2091 steps per epoch
+  epoch 1 step 200/2091 | train loss 0.1751 acc 0.9709 | 0h 00m 34s elapsed, ~0h 05m 18s left
+  epoch 1 step 400/2091 | train loss 0.1106 acc 0.9814 | 0h 01m 07s elapsed, ~0h 04m 44s left
+  epoch 1 step 600/2091 | train loss 0.0829 acc 0.9854 | 0h 01m 40s elapsed, ~0h 04m 09s left
+  epoch 1 step 800/2091 | train loss 0.0686 acc 0.9881 | 0h 02m 14s elapsed, ~0h 03m 37s left
+  epoch 1 step 1000/2091 | train loss 0.0645 acc 0.9893 | 0h 02m 48s elapsed, ~0h 03m 03s left
+  epoch 1 step 1200/2091 | train loss 0.0585 acc 0.9903 | 0h 03m 22s elapsed, ~0h 02m 30s left
+  epoch 1 step 1400/2091 | train loss 0.0527 acc 0.9911 | 0h 03m 56s elapsed, ~0h 01m 56s left
+  epoch 1 step 1600/2091 | train loss 0.0487 acc 0.9918 | 0h 04m 29s elapsed, ~0h 01m 22s left
+  epoch 1 step 1800/2091 | train loss 0.0475 acc 0.9922 | 0h 05m 01s elapsed, ~0h 00m 49s left
+  epoch 1 step 2000/2091 | train loss 0.0451 acc 0.9927 | 0h 05m 35s elapsed, ~0h 00m 15s left
+  epoch 1 step 2091/2091 | train loss 0.0443 acc 0.9927 | 0h 05m 50s elapsed, ~0h 00m 00s left
+  epoch 1 finished 2026-12-15 17:12:02 | took 0h 06m 01s | train loss 0.0443 | val loss 0.0015 acc 0.9996 f1 0.9996  <- best
+  epoch 2 step 200/2091 | train loss 0.0061 acc 0.9991 | 0h 00m 33s elapsed, ~0h 05m 14s left
+  epoch 2 step 400/2091 | train loss 0.0092 acc 0.9986 | 0h 01m 08s elapsed, ~0h 04m 46s left
+  epoch 2 step 600/2091 | train loss 0.0117 acc 0.9984 | 0h 01m 41s elapsed, ~0h 04m 10s left
+  epoch 2 step 800/2091 | train loss 0.0102 acc 0.9984 | 0h 02m 13s elapsed, ~0h 03m 35s left
+  epoch 2 step 1000/2091 | train loss 0.0093 acc 0.9984 | 0h 02m 46s elapsed, ~0h 03m 02s left
+  epoch 2 step 1200/2091 | train loss 0.0104 acc 0.9983 | 0h 03m 21s elapsed, ~0h 02m 29s left
+  epoch 2 step 1400/2091 | train loss 0.0096 acc 0.9984 | 0h 03m 54s elapsed, ~0h 01m 56s left
+  epoch 2 step 1600/2091 | train loss 0.0084 acc 0.9986 | 0h 04m 27s elapsed, ~0h 01m 22s left
+  epoch 2 step 1800/2091 | train loss 0.0079 acc 0.9986 | 0h 05m 00s elapsed, ~0h 00m 48s left
+  epoch 2 step 2000/2091 | train loss 0.0082 acc 0.9985 | 0h 05m 33s elapsed, ~0h 00m 15s left
+  epoch 2 step 2091/2091 | train loss 0.0078 acc 0.9986 | 0h 05m 49s elapsed, ~0h 00m 00s left
+  epoch 2 finished 2026-12-15 17:18:03 | took 0h 06m 00s | train loss 0.0078 | val loss 0.0183 acc 0.9979 f1 0.9979
+  epoch 3 step 200/2091 | train loss 0.0045 acc 0.9994 | 0h 00m 34s elapsed, ~0h 05m 21s left
+  epoch 3 step 400/2091 | train loss 0.0121 acc 0.9980 | 0h 01m 07s elapsed, ~0h 04m 45s left
+  epoch 3 step 600/2091 | train loss 0.0103 acc 0.9983 | 0h 01m 41s elapsed, ~0h 04m 10s left
+  epoch 3 step 800/2091 | train loss 0.0095 acc 0.9984 | 0h 02m 13s elapsed, ~0h 03m 35s left
+  epoch 3 step 1000/2091 | train loss 0.0089 acc 0.9985 | 0h 02m 46s elapsed, ~0h 03m 02s left
+  epoch 3 step 1200/2091 | train loss 0.0084 acc 0.9985 | 0h 03m 20s elapsed, ~0h 02m 28s left
+  epoch 3 step 1400/2091 | train loss 0.0081 acc 0.9985 | 0h 03m 55s elapsed, ~0h 01m 56s left
+  epoch 3 step 1600/2091 | train loss 0.0099 acc 0.9985 | 0h 04m 28s elapsed, ~0h 01m 22s left
+  epoch 3 step 1800/2091 | train loss 0.0095 acc 0.9985 | 0h 05m 01s elapsed, ~0h 00m 49s left
+  epoch 3 step 2000/2091 | train loss 0.0089 acc 0.9986 | 0h 05m 35s elapsed, ~0h 00m 15s left
+  epoch 3 step 2091/2091 | train loss 0.0090 acc 0.9985 | 0h 05m 50s elapsed, ~0h 00m 00s left
+  epoch 3 finished 2026-12-15 17:24:05 | took 0h 06m 02s | train loss 0.0090 | val loss 0.0560 acc 0.9910 f1 0.9910
+[roberta] stage2_raw_enclr2e-05 finished 2026-12-15 17:24:05 | total 0h 18m 06s | best val acc 0.9996 (epoch 1)
+[roberta] trainable: encoder layers 9-12 = 28,351,488 weights, head = 566,273 | frozen: embeddings + layers 1-8 | 23.1% of 125,211,905 weights train
+
+[roberta] stage2_raw_enclr5e-05 started 2026-12-15 17:24:07 | head starts from stage1_raw_required_lr0.0003_do0.1 (val acc 0.9977) | 2091 steps per epoch
+  epoch 1 step 200/2091 | train loss 0.3223 acc 0.9553 | 0h 00m 34s elapsed, ~0h 05m 19s left
+  epoch 1 step 400/2091 | train loss 0.1879 acc 0.9733 | 0h 01m 07s elapsed, ~0h 04m 43s left
+  epoch 1 step 600/2091 | train loss 0.1451 acc 0.9798 | 0h 01m 40s elapsed, ~0h 04m 08s left
+  epoch 1 step 800/2091 | train loss 0.1126 acc 0.9840 | 0h 02m 14s elapsed, ~0h 03m 36s left
+  epoch 1 step 1000/2091 | train loss 0.1003 acc 0.9861 | 0h 02m 48s elapsed, ~0h 03m 03s left
+  epoch 1 step 1200/2091 | train loss 0.0898 acc 0.9873 | 0h 03m 21s elapsed, ~0h 02m 29s left
+  epoch 1 step 1400/2091 | train loss 0.0817 acc 0.9885 | 0h 03m 55s elapsed, ~0h 01m 56s left
+  epoch 1 step 1600/2091 | train loss 0.0748 acc 0.9895 | 0h 04m 28s elapsed, ~0h 01m 22s left
+  epoch 1 step 1800/2091 | train loss 0.0708 acc 0.9901 | 0h 05m 01s elapsed, ~0h 00m 49s left
+  epoch 1 step 2000/2091 | train loss 0.0650 acc 0.9909 | 0h 05m 35s elapsed, ~0h 00m 15s left
+  epoch 1 step 2091/2091 | train loss 0.0630 acc 0.9912 | 0h 05m 50s elapsed, ~0h 00m 00s left
+  epoch 1 finished 2026-12-15 17:30:11 | took 0h 06m 02s | train loss 0.0630 | val loss 0.0072 acc 0.9981 f1 0.9981  <- best
+  epoch 2 step 200/2091 | train loss 0.0279 acc 0.9959 | 0h 00m 36s elapsed, ~0h 05m 38s left
+  epoch 2 step 400/2091 | train loss 0.0204 acc 0.9970 | 0h 01m 10s elapsed, ~0h 04m 57s left
+  epoch 2 step 600/2091 | train loss 0.0170 acc 0.9973 | 0h 01m 45s elapsed, ~0h 04m 22s left
+  epoch 2 step 800/2091 | train loss 0.0149 acc 0.9977 | 0h 02m 18s elapsed, ~0h 03m 43s left
+  epoch 2 step 1000/2091 | train loss 0.0151 acc 0.9976 | 0h 02m 51s elapsed, ~0h 03m 07s left
+  epoch 2 step 1200/2091 | train loss 0.0151 acc 0.9975 | 0h 03m 26s elapsed, ~0h 02m 33s left
+  epoch 2 step 1400/2091 | train loss 0.0131 acc 0.9978 | 0h 03m 59s elapsed, ~0h 01m 58s left
+  epoch 2 step 1600/2091 | train loss 0.0128 acc 0.9980 | 0h 04m 32s elapsed, ~0h 01m 23s left
+  epoch 2 step 1800/2091 | train loss 0.0118 acc 0.9982 | 0h 05m 05s elapsed, ~0h 00m 49s left
+  epoch 2 step 2000/2091 | train loss 0.0106 acc 0.9983 | 0h 05m 38s elapsed, ~0h 00m 15s left
+  epoch 2 step 2091/2091 | train loss 0.0107 acc 0.9983 | 0h 05m 54s elapsed, ~0h 00m 00s left
+  epoch 2 finished 2026-12-15 17:36:17 | took 0h 06m 05s | train loss 0.0107 | val loss 0.0028 acc 0.9994 f1 0.9994  <- best
+  epoch 3 step 200/2091 | train loss 0.0086 acc 0.9988 | 0h 00m 34s elapsed, ~0h 05m 23s left
+  epoch 3 step 400/2091 | train loss 0.0074 acc 0.9986 | 0h 01m 08s elapsed, ~0h 04m 47s left
+  epoch 3 step 600/2091 | train loss 0.0064 acc 0.9986 | 0h 01m 41s elapsed, ~0h 04m 12s left
+  epoch 3 step 800/2091 | train loss 0.0080 acc 0.9984 | 0h 02m 14s elapsed, ~0h 03m 36s left
+  epoch 3 step 1000/2091 | train loss 0.0094 acc 0.9983 | 0h 02m 47s elapsed, ~0h 03m 03s left
+  epoch 3 step 1200/2091 | train loss 0.0100 acc 0.9983 | 0h 03m 21s elapsed, ~0h 02m 29s left
+  epoch 3 step 1400/2091 | train loss 0.0095 acc 0.9984 | 0h 03m 56s elapsed, ~0h 01m 56s left
+  epoch 3 step 1600/2091 | train loss 0.0100 acc 0.9984 | 0h 04m 29s elapsed, ~0h 01m 22s left
+  epoch 3 step 1800/2091 | train loss 0.0104 acc 0.9983 | 0h 05m 03s elapsed, ~0h 00m 49s left
+  epoch 3 step 2000/2091 | train loss 0.0101 acc 0.9983 | 0h 05m 37s elapsed, ~0h 00m 15s left
+  epoch 3 step 2091/2091 | train loss 0.0120 acc 0.9982 | 0h 05m 52s elapsed, ~0h 00m 00s left
+  epoch 3 finished 2026-12-15 17:42:21 | took 0h 06m 03s | train loss 0.0120 | val loss 0.0729 acc 0.9891 f1 0.9892
+[roberta] stage2_raw_enclr5e-05 finished 2026-12-15 17:42:21 | total 0h 18m 14s | best val acc 0.9994 (epoch 2)
+[roberta] trainable: encoder layers 9-12 = 28,351,488 weights, head = 566,273 | frozen: embeddings + layers 1-8 | 23.1% of 125,211,905 weights train
+
+[roberta] stage2_prep_enclr2e-05 started 2026-12-15 17:42:22 | head starts from stage1_prep_required_lr0.0003_do0.3 (val acc 0.9712) | 2091 steps per epoch
+  epoch 1 step 200/2091 | train loss 0.4417 acc 0.8975 | 0h 00m 17s elapsed, ~0h 02m 37s left
+  epoch 1 step 400/2091 | train loss 0.4073 acc 0.9016 | 0h 00m 33s elapsed, ~0h 02m 20s left
+  epoch 1 step 600/2091 | train loss 0.3782 acc 0.9128 | 0h 00m 50s elapsed, ~0h 02m 04s left
+  epoch 1 step 800/2091 | train loss 0.3589 acc 0.9192 | 0h 01m 07s elapsed, ~0h 01m 48s left
+  epoch 1 step 1000/2091 | train loss 0.3289 acc 0.9257 | 0h 01m 23s elapsed, ~0h 01m 31s left
+  epoch 1 step 1200/2091 | train loss 0.3123 acc 0.9312 | 0h 01m 40s elapsed, ~0h 01m 14s left
+  epoch 1 step 1400/2091 | train loss 0.2898 acc 0.9355 | 0h 01m 57s elapsed, ~0h 00m 58s left
+  epoch 1 step 1600/2091 | train loss 0.2730 acc 0.9386 | 0h 02m 14s elapsed, ~0h 00m 41s left
+  epoch 1 step 1800/2091 | train loss 0.2642 acc 0.9410 | 0h 02m 30s elapsed, ~0h 00m 24s left
+  epoch 1 step 2000/2091 | train loss 0.2568 acc 0.9431 | 0h 02m 47s elapsed, ~0h 00m 08s left
+  epoch 1 step 2091/2091 | train loss 0.2537 acc 0.9441 | 0h 02m 54s elapsed, ~0h 00m 00s left
+  epoch 1 finished 2026-12-15 17:45:23 | took 0h 03m 00s | train loss 0.2537 | val loss 0.0869 acc 0.9764 f1 0.9767  <- best
+  epoch 2 step 200/2091 | train loss 0.1242 acc 0.9716 | 0h 00m 17s elapsed, ~0h 02m 39s left
+  epoch 2 step 400/2091 | train loss 0.1315 acc 0.9692 | 0h 00m 34s elapsed, ~0h 02m 23s left
+  epoch 2 step 600/2091 | train loss 0.1344 acc 0.9693 | 0h 00m 50s elapsed, ~0h 02m 05s left
+  epoch 2 step 800/2091 | train loss 0.1350 acc 0.9698 | 0h 01m 07s elapsed, ~0h 01m 48s left
+  epoch 2 step 1000/2091 | train loss 0.1330 acc 0.9704 | 0h 01m 23s elapsed, ~0h 01m 31s left
+  epoch 2 step 1200/2091 | train loss 0.1354 acc 0.9707 | 0h 01m 40s elapsed, ~0h 01m 15s left
+  epoch 2 step 1400/2091 | train loss 0.1316 acc 0.9714 | 0h 01m 57s elapsed, ~0h 00m 58s left
+  epoch 2 step 1600/2091 | train loss 0.1321 acc 0.9714 | 0h 02m 14s elapsed, ~0h 00m 41s left
+  epoch 2 step 1800/2091 | train loss 0.1328 acc 0.9716 | 0h 02m 30s elapsed, ~0h 00m 24s left
+  epoch 2 step 2000/2091 | train loss 0.1302 acc 0.9719 | 0h 02m 47s elapsed, ~0h 00m 08s left
+  epoch 2 step 2091/2091 | train loss 0.1320 acc 0.9718 | 0h 02m 55s elapsed, ~0h 00m 00s left
+  epoch 2 finished 2026-12-15 17:48:24 | took 0h 03m 00s | train loss 0.1320 | val loss 0.1230 acc 0.9649 f1 0.9659
+  epoch 3 step 200/2091 | train loss 0.0724 acc 0.9834 | 0h 00m 17s elapsed, ~0h 02m 40s left
+  epoch 3 step 400/2091 | train loss 0.0802 acc 0.9834 | 0h 00m 34s elapsed, ~0h 02m 22s left
+  epoch 3 step 600/2091 | train loss 0.0794 acc 0.9845 | 0h 00m 50s elapsed, ~0h 02m 05s left
+  epoch 3 step 800/2091 | train loss 0.0819 acc 0.9840 | 0h 01m 07s elapsed, ~0h 01m 47s left
+  epoch 3 step 1000/2091 | train loss 0.0830 acc 0.9836 | 0h 01m 23s elapsed, ~0h 01m 31s left
+  epoch 3 step 1200/2091 | train loss 0.0830 acc 0.9835 | 0h 01m 40s elapsed, ~0h 01m 14s left
+  epoch 3 step 1400/2091 | train loss 0.0838 acc 0.9833 | 0h 01m 57s elapsed, ~0h 00m 58s left
+  epoch 3 step 1600/2091 | train loss 0.0864 acc 0.9829 | 0h 02m 14s elapsed, ~0h 00m 41s left
+  epoch 3 step 1800/2091 | train loss 0.0894 acc 0.9822 | 0h 02m 31s elapsed, ~0h 00m 24s left
+  epoch 3 step 2000/2091 | train loss 0.0908 acc 0.9819 | 0h 02m 47s elapsed, ~0h 00m 08s left
+  epoch 3 step 2091/2091 | train loss 0.0906 acc 0.9818 | 0h 02m 55s elapsed, ~0h 00m 00s left
+  epoch 3 finished 2026-12-15 17:51:25 | took 0h 03m 00s | train loss 0.0906 | val loss 0.2602 acc 0.9592 f1 0.9607
+[roberta] stage2_prep_enclr2e-05 finished 2026-12-15 17:51:25 | total 0h 09m 02s | best val acc 0.9764 (epoch 1)
+===== roberta finished 2026-12-15 17:51:26 | 0h 52m 00s =====
+Notebook started 2026-12-15 16:07:15, finished 2026-12-15 17:52:48, total 1h 45m 33s on Tesla T4

@@ -1,0 +1,9 @@
+sample_id,source,label,n_words,n_wrong,mean_prob_ai,excerpt
+finance_1532_ai,finance,1,5,8,0.0012016636390425031,“Top down” and “bottom-up approach
+finance_3255_ai,finance,1,63,8,0.0008519207308175001,"a) There are several websites that offer long-term charts for the US Dollar Index. Some options include:FRED (Federal Reserve Economic Data), a database maintained by the Federal Reserve Bank of St. Louis: https://fred.s"
+open_qa_1172_ai,open_qa,1,5,8,0.02103461526685008,Isaac Newton died in 1727.
+open_qa_794_ai,open_qa,1,11,8,0.03628688656977088,There are 23 districts in the Indian state of West Bengal.
+open_qa_34_ai,open_qa,1,48,7,0.11754016449591248,"One tablespoon of water is equivalent to approximately 15 milliliters (mL). It is a unit of volume equal to 1/2 fluid ounce or about 15 milliliters. In the US, a tablespoon is equal to approximately 14.8 mL. In the UK, a"
+medicine_1109_human,medicine,0,136,6,0.67344821951182,"with regards to tuberculosis it will depend if your in latent TB or active TB. In Latent TB,you have a TB infection, but the bacteria remain in your body in an inactive state and cause no symptoms.it is sometimes called "
+reddit_eli5_11509_ai,reddit_eli5,1,81,6,0.32157332125,"People go to college to major in business because they want to learn how to run a company or manage a team of employees. A business degree teaches you how to make good decisions for a company, how to lead and motivate a "
+reddit_eli5_7475_human,reddit_eli5,0,289,6,0.734875984625,"Your joints can make a variety of sounds : popping , cracking , grinding , and snapping . The joints that "" crack "" are the knuckles , knees , ankles , back , and neck . There are different reasons why these joints "" sou"

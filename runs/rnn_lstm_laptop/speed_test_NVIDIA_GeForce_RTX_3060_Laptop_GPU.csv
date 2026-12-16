@@ -1,5 +1,0 @@
-device,model,version,sec_for_sample,est_full_epoch
-NVIDIA GeForce RTX 3060 Laptop GPU,rnn,raw,2.8,0h 00m 31s
-NVIDIA GeForce RTX 3060 Laptop GPU,rnn,prep,1.6,0h 00m 18s
-NVIDIA GeForce RTX 3060 Laptop GPU,lstm,raw,1.9,0h 00m 21s
-NVIDIA GeForce RTX 3060 Laptop GPU,lstm,prep,1.7,0h 00m 19s

@@ -1,8 +1,9 @@
-# Project brief
-*.pdf
+# Project brief from the course (the technical report in report/ IS tracked)
+DL_Final_Project_*.pdf
 
-# Model checkpoints (~184 MB in runs/; recreate by running the notebooks)
+# Model checkpoints (hundreds of MB; kept on Google Drive, see README "Checkpoints")
 *.pt
+checkpoints/
 
 # Python / Jupyter
 __pycache__/

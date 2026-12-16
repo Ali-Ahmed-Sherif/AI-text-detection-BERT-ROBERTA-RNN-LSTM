@@ -1,0 +1,5 @@
+model,version,run,accuracy,precision,recall,specificity,f1,tn,fp,fn,tp,inference_sec_total,inference_ms_per_text
+LSTM,prep,lstm_prep_lr0.001_h256,0.9622,0.9636,0.9608,0.9637,0.9622,4592,173,187,4578,1.2,0.126
+LSTM,raw,lstm_raw_lr0.001_h256,0.9905,0.9943,0.9866,0.9943,0.9904,4738,27,64,4701,1.67,0.176
+RNN,prep,rnn_prep_lr0.001_h128,0.9477,0.9649,0.9293,0.9662,0.9468,4604,161,337,4428,0.81,0.085
+RNN,raw,rnn_raw_lr0.001_h256,0.985,0.9894,0.9805,0.9895,0.9849,4715,50,93,4672,1.55,0.163

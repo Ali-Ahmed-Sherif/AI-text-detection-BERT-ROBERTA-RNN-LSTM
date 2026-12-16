@@ -1,6 +1,0 @@
-stage,max_length,batch,status,sec_per_step,peak_GB,min_per_epoch,texts_per_sec,min_to_encode_all_texts
-2: fine-tune top 4 layers,256,16,ok,0.174,1.44,6.1,,
-2: fine-tune top 4 layers,512,8,ok,0.185,1.44,12.9,,
-2: fine-tune top 4 layers,512,16,ok,0.336,2.0,11.7,,
-1: frozen encoder,256,64,ok,,1.01,,181.0,4.4
-1: frozen encoder,512,64,ok,,1.36,,83.0,9.6
